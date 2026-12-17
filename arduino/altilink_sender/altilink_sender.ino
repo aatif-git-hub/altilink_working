@@ -4,7 +4,7 @@
 #include <ArduinoJson.h>
 #include <TinyGPSPlus.h>
 
-#define GROUP_ID "ALT-9C3X"
+#define GROUP_ID "ALT-LBJR"
 #define MEMBER_ID "M02"
 
 // LoRa configuration
